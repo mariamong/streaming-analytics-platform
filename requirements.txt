@@ -1,0 +1,22 @@
+# Core dependencies
+# Updated for Python 3.13 compatibility
+pyspark==3.5.3
+confluent-kafka>=2.0.0  # Python 3.13 compatible (replaces kafka-python)
+pandas==2.2.2  # Python 3.13 compatible
+numpy==1.26.4
+
+# Utilities
+python-dotenv==1.0.1
+
+# Note: pyarrow is optional - Spark has built-in Parquet support
+# Install separately if needed: pip install pyarrow
+# pyarrow==17.0.0
+
+# Visualization (optional - for analytics/visualize.py)
+matplotlib>=3.10.0
+seaborn>=0.13.0
+
+# Jupyter for notebooks (optional)
+# jupyter>=1.0.0
+# ipykernel>=6.27.0
+
